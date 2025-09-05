@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Vente - Où trouver ?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="bootstrap5/bootstrap5/css/bootstrap.css">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    .card-option {
+      border: 1px solid #dee2e6;
+      border-radius: 1rem;
+      padding: 2rem 1rem;
+      transition: box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .card-option:hover {
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-option i {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-search {
+      border: 1px solid #dee2e6;
+      border-radius: 1rem;
+      padding: 0.5rem 1rem;
+    }
+
+    .form-search input {
+      border: none;
+      outline: none;
+      flex-grow: 1;
+    }
+  </style>
+</head>
+
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <!-- <a class="navbar-brand" href="#">Store</a> -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div style="gap: 3em;" class="collapse navbar-collapse" id="navbarNavDropdown">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+            class="icon icon-tabler icons-tabler-filled icon-tabler-brand-apple">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path
+              d="M15.079 5.999l.239 .012c1.43 .097 3.434 1.013 4.508 2.586a1 1 0 0 1 -.344 1.44c-.05 .028 -.372 .158 -.497 .217a4.15 4.15 0 0 0 -.722 .431c-.614 .461 -.948 1.009 -.942 1.694c.01 .885 .339 1.454 .907 1.846c.208 .143 .436 .253 .666 .33c.126 .043 .426 .116 .444 .122a1 1 0 0 1 .662 .942c0 2.621 -3.04 6.381 -5.286 6.381c-.79 0 -1.272 -.091 -1.983 -.315l-.098 -.031c-.463 -.146 -.702 -.192 -1.133 -.192c-.52 0 -.863 .06 -1.518 .237l-.197 .053c-.575 .153 -.964 .226 -1.5 .248c-2.749 0 -5.285 -5.093 -5.285 -9.072c0 -3.87 1.786 -6.92 5.286 -6.92c.297 0 .598 .045 .909 .128c.403 .107 .774 .26 1.296 .508c.787 .374 .948 .44 1.009 .44h.016c.03 -.003 .128 -.047 1.056 -.457c1.061 -.467 1.864 -.685 2.746 -.616l-.24 -.012z" />
+            <path d="M14 1a1 1 0 0 1 1 1a3 3 0 0 1 -3 3a1 1 0 0 1 -1 -1a3 3 0 0 1 3 -3z" />
+          </svg>
+          <ul class="navbar-nav  gap-3 ">
+            <li class="nav-item">
+              <a class="nav-link" href="store.html">Store</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Mac.html">Mac</a>
+            </li>
+            <!-- <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Mac</a>
+        </li> -->
+            <li class="nav-item">
+              <a class="nav-link" href="#">iPad</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Iphone.html">Iphone</a>
+            </li>
+            <!-- <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            watch
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li> -->
+            <li class="nav-item">
+              <a class="nav-link" href="apple watch.html">Watch</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Vision</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Airpods</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tv.html">Tv&Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Entertainment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="accesoir.html">Accesories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="support.html">Support</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="OU trouver.html"> Ou trouver</a>
+            </li>
+          </ul>
+          <div class="gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+              <path d="M21 21l-6 -6" />
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path
+                d="M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304z" />
+              <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+            </svg>
+          </div>
+
+        </div>
+    </nav>
+  </header>
+  <div class="container text-center py-5">
+
+    <h5 class="fw-semibold text-start mb-3">Où trouver ?</h5>
+    <hr>
+
+    <h2 class="fw-bold">Vente</h2>
+    <p class="text-muted">Magasins Apple Store et revendeurs agréés Apple</p>
+    <a href="appl.html" class="text-primary mb-4 d-block"><i class="bi bi-arrow-left"></i> Retour à la page d’accueil</a>
+
+    <!-- Search -->
+    <div class="d-flex align-items-center justify-content-center mb-4 form-search mx-auto" style="max-width: 500px;">
+      <input type="text" class="form-control border-0 shadow-none"
+        placeholder="Saisissez une adresse ou un code postal">
+      <i class="bi bi-geo-alt-fill text-secondary"></i>
+    </div>
+
+    <!-- Produits -->
+    <div class="row justify-content-center g-3 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="card-option">
+          <i class="bi bi-phone"></i>
+          <div>All Products</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card-option">
+          <i class="bi bi-display"></i>
+          <div>Mac</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card-option">
+          <i class="bi bi-tablet"></i>
+          <div>iPad</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card-option">
+          <i class="bi bi-boombox"></i>
+          <div>iPod</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Boutons -->
+    <div class="d-flex justify-content-center gap-3 mb-4">
+      <button class="btn btn-light">Réinitialisation</button>
+      <button class="btn btn-primary">Aller</button>
+    </div>
+
+    <!-- Langue -->
+    <div class="border-top pt-3 text-center text-muted">
+      Sélectionner votre langue
+      <span class="fw-bold text-dark">Français</span> |
+      <a href="#" class="text-decoration-none">English</a>
+    </div>
+
+  </div>
+
+  <!-- Footer style Apple -->
+  <footer class="bg-light mt-5 pt-4 border-top">
+    <div class="container">
+
+      <!-- Fil d’Ariane -->
+      <div class="d-flex align-items-center mb-3">
+        <i class="bi bi-apple fs-5 me-2"></i>
+        <span class="text-muted"></span>
+        <span class="ms-2">Où trouver ?</span>
+      </div>
+
+      <!-- Colonnes de liens -->
+      <div class="row row-cols-2 row-cols-md-4 g-3">
+        <div>
+          <h6 class="fw-bold">Explorer</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-decoration-none text-muted">Mac</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">iPad</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">iPhone</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Music</a></li>
+            <li><a href="airpod.html" class="text-decoration-none text-muted">AirPods</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">iPod touch</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">AirTag</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h6 class="fw-bold">Services</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-decoration-none text-muted">Apple Music</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Apple Arcade</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">iCloud</a></li>
+          </ul>
+          <h6 class="fw-bold mt-3">Compte</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-decoration-none text-muted">Gérer votre identifiant Apple</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">iCloud.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h6 class="fw-bold">Valeurs d'Apple</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-decoration-none text-muted">Confidentialité</a></li>
+          </ul>
+          <h6 class="fw-bold mt-3">À propos d'Apple</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-decoration-none text-muted">Newsroom</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Direction d’Apple</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Investisseurs</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Éthique et conformité</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Lien "trouver un revendeur" -->
+      <div class="mt-4">
+        <a href="#" class="text-decoration-none text-primary small">Trouvez un revendeur.</a>
+      </div>
+
+      <!-- Ligne du bas -->
+      <div
+        class="d-flex flex-column flex-md-row justify-content-between align-items-center border-top pt-3 mt-4 small text-muted">
+        <div class="mb-2 mb-md-0">
+          Copyright © 2025 Apple Inc. Tous droits réservés.
+        </div>
+        <div>
+          <a href="#" class="text-muted text-decoration-none me-3">Conditions d’utilisation</a>
+          <a href="#" class="text-muted text-decoration-none me-3">Plan du site</a>
+          <span>Sénégal</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

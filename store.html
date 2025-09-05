@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap5/bootstrap5/css/bootstrap.css">
+    <title>stores</title>
+
+    <style>
+      body{
+        padding: 30px;
+      }
+    </style>
+</head>
+<body>
+     <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <!-- <a class="navbar-brand" href="#">Store</a> -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div style="gap: 3em;" class="collapse navbar-collapse" id="navbarNavDropdown">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+            class="icon icon-tabler icons-tabler-filled icon-tabler-brand-apple">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path
+              d="M15.079 5.999l.239 .012c1.43 .097 3.434 1.013 4.508 2.586a1 1 0 0 1 -.344 1.44c-.05 .028 -.372 .158 -.497 .217a4.15 4.15 0 0 0 -.722 .431c-.614 .461 -.948 1.009 -.942 1.694c.01 .885 .339 1.454 .907 1.846c.208 .143 .436 .253 .666 .33c.126 .043 .426 .116 .444 .122a1 1 0 0 1 .662 .942c0 2.621 -3.04 6.381 -5.286 6.381c-.79 0 -1.272 -.091 -1.983 -.315l-.098 -.031c-.463 -.146 -.702 -.192 -1.133 -.192c-.52 0 -.863 .06 -1.518 .237l-.197 .053c-.575 .153 -.964 .226 -1.5 .248c-2.749 0 -5.285 -5.093 -5.285 -9.072c0 -3.87 1.786 -6.92 5.286 -6.92c.297 0 .598 .045 .909 .128c.403 .107 .774 .26 1.296 .508c.787 .374 .948 .44 1.009 .44h.016c.03 -.003 .128 -.047 1.056 -.457c1.061 -.467 1.864 -.685 2.746 -.616l-.24 -.012z" />
+            <path d="M14 1a1 1 0 0 1 1 1a3 3 0 0 1 -3 3a1 1 0 0 1 -1 -1a3 3 0 0 1 3 -3z" />
+          </svg>
+          <ul class="navbar-nav  gap-3 ">
+            <li class="nav-item">
+              <a class="nav-link" href="store.html">Store</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Mac.html">Mac</a>
+            </li>
+            <!-- <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Mac</a>
+        </li> -->
+            <li class="nav-item">
+              <a class="nav-link" href="#">iPad</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Iphone.html">Iphone</a>
+            </li>
+            <!-- <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            watch
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li> -->
+            <li class="nav-item">
+              <a class="nav-link" href="apple watch.html">Watch</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Vision</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Airpods</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tv.html">Tv&Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Entertainment</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="accesoir.html">Accesories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="support.html">Support</a>
+            </li>
+            <!-- <li class="nav-item">
+              <a class="nav-link" href="OU trouver.html"> Ou trouver</a>
+            </li> -->
+          </ul>
+          <div class="gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+              <path d="M21 21l-6 -6" />
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path
+                d="M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304z" />
+              <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+            </svg>
+          </div>
+
+        </div>
+    </nav>
+  </header>
+
+  <div>
+    <h1 style="margin: 50px 0 0 50px ; padding: 10px;">Shop Apple Watch </h1>
+<nav style="margin-top: 50px;"  class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">All Models</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Shopping guides</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">ways to save</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Apple watch Bands </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Apple watch Bands </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Setup and Support  </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">The Apple watch Experience </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Special</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  </div>
+  <div style="padding: 30px;"><H2 style="margin-top: 20px;">All models. <span style="color: rgb(182, 179, 179);">Take your pick.</span></H2></div>
+
+ <div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Apple Watch series 10</h2>
+    <img src="image/strore/watch-card-40-s10-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <p class="text-muted mt-2">From $399 or $33.25/mo:for 12 mo.+</p>
+    <button class="btn btn-primary">buy</button>
+  </div>
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Apple Watch Ultra 2</h2>
+    <img src="image/strore/watch-card-40-ultra2-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <p class="text-muted mt-2">From $799 or $66.58/mo:for 12 mo.+</p>
+    <button class="btn btn-primary">buy</button>
+  </div>
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Apple Watch SE</h2>
+    <img src="image/strore/watch-card-40-se-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <p class="text-muted mt-2">From $224 or $20.75/mo:for 12 mo.+</p>
+    <button class="btn btn-primary">buy</button>
+  </div>
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Apple Watch Hermès Serie 10</h2>
+    <img src="image/strore/watch-card-40-hermes-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <p class="text-muted mt-2">Exclusivité Hermès</p>
+    <button class="btn btn-primary">buy</button>
+  </div>
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Apple Watch Hermès Ultra 2</h2>
+    <img src="image/strore/watch-card-40-hermes-ultra-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <p class="text-muted mt-2">Exclusivité Hermès</p>
+    <button class="btn btn-primary">buy</button>
+  </div>
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Accessoires Apple Watch</h2>
+    <img src="image/strore/watch-card-40-acc-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <p class="text-muted mt-2">Explorez tous les accessoires</p>
+    <button class="btn btn-primary">buy</button>
+  </div>
+
+</div>
+
+
+ 
+  <div> <h2>Shopping guides. <span style="color: rgb(163, 165, 167);">There’s an Apple Watch for everyone.</span></h2></div>
+
+
+   <div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>COMPARE ALL MODELS</p>
+    <h2>Which Apple Watch is right for you?</h2>
+    <img src="image/strore/watch-card-40-compare-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>APPLE WATCH FOR YOURS</p>
+    <h2>Independance for them . <br>Peace of mind for you</h2>
+    <img src="image/strore/watch-card-50-family-setup-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+   
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>CARBON NEUTRAL</p>
+    <h2>Carbon neutral pairings for  every Apple Watch.</h2>
+    <p>Learn more at apple.com/2030</p>
+    <img src="image/strore/watch-card-40-carbon-neutral-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>APPLE WATCH SPECIALIST</p>
+    <h2>Shop one on with a specialiste. online or in a strore</h2>
+    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-50-specialist-help-202506?wid=4000&hei=4167&fmt=p-jpg&qlt=95&.v=THN0bHQ3aXRUWnE1b2xJYU54emRxUkxnN3NTOHN5WTV1c3NEYkc1TXhDMWorUGRVSzBNTnk4aWVXZTBsSnJkbEhjUnA4dFc4UjhxaGJyeTZ4TGxiTlExd2w0cFRwTkFXcVMrRy8xS0hPK0lEdy95Q3A2S0JzaWhsQ1ZhR3czdEw" alt="" style="width: 100%; border-radius: 10px;">
+
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>APPLE WATCH STUDIO</p>
+    <h2>Mix.Match.<br>Make it yours</h2>
+    <img src="image/strore/stick/watch-card-40-studio-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>How to trade in your <br>Apple Watch</h2>
+    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-50-specialist-help-202403?wid=960&hei=1000&fmt=png-alpha&.v=THN0bHQ3aXRUWnE1b2xJYU54emRxUkxnN3NTOHN5WTV1c3NEYkc1TXhDMHpDSUNCV1Y3L2RIdkNlclR0M1NocC9vSTgrUklqZzI2QVVtd2lSWjdFZGRpNjVVd3FYL3JLNkNGY1pHMkttNER5TXZZdnVJS2V4Y3ZsNXpPM3JRei8" alt="" style="width: 100%; border-radius: 10px;">
+   
+  </div>
+
+</div>
+ <div> <h2>Ways to save. <span style="color: rgb(163, 165, 167);">Find what works for you.</span></h2></div>
+
+ 
+ 
+ 
+ <div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>LOW MONTHLY PAYMENTS</p>
+    <h2> Get 0% APR when you choose to tcheck out with Apple Card Monthly Installements</h2>
+    <img src="image/strore/watch-card-50-acmi-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>APPLE TRADE IN</p>
+    <h2>Trade in your device, get credit  toward a new one.</h2>
+    <img src="image/strore/watch-card-50-tradein-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>CERTIFIED REFURBISHED</p>
+    <h2>Shop refurbished Apple products backed by  a one-years warranty.</h2>
+    <img src="image/strore/all-card-50-refurb-202408.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>APPLE CARD</p>
+    <h2>Get 3%  back in Daily cash with Apple CARD</h2>
+    <img src="image/promo_apple_card__5cm7draujpey_medium_2x.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  
+
+  
+</div>
+
+
+<div> <h2>Apple Watch bands. <span style="color: rgb(163, 165, 167);">Complete the look.</span></h2></div>
+
+
+   
+<div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class="text-center bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>Explore all Apple Watch bands.</h2>
+    <img src="image/strore/watch-card-50-watch-bands-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MDV54.jpg" alt="" style="width: 100%; border-radius: 10px;">
+      <h2>46mm Periwinks Sport Loop</h2>
+      <p style="margin-top: 200px;">$49.00 </p>
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+   
+    <img src="image/strore/MDT54ref.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <h2>46mm Tangerine Sport Band - M/L</h2>
+     <p style="margin-top: 200px;">$49.00 </p>
+
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MXMH3.jpg" alt="" style="width: 100%; border-radius: 10px;">
+     <h2>46mm Gold Link Bracelet</h2>
+     <p style="margin-top: 200px;">$49.00 </p>
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MXKF3ref.jpg" alt="" style="width: 100%; border-radius: 10px;">
+       <h2>Boucle milanaise en titane noir 49 mm - Moyenne</h2>
+       <p style="margin-top: 200px;">$199.00 </p>
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MXU13.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <h2>Boucle Nike Sport Gris/Bleu 46 mm</h2>
+      <p style="margin-top: 200px;">$199.00 </p>
+  </div>
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MDL04ref.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <h2>Boucle solo tressée pivoine 46 mm - Taille 6</h2>
+    <p style="margin-top: 200px;">$99.00 </p>
+
+  </div>
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MXWT3ref.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <h2>Lien magnétique Blackberry 46 mm - M/L</h2>
+        <p style="margin-top: 200px;">$99.00 </p>
+  </div>
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MC7J4ref.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <h2>Boucle milanaise naturelle 46 mm - M/L</h2>
+     <p style="margin-top: 200px;">$99.00 </p>
+  </div>
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <img src="image/strore/MDFU4.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    <h2>Mix.Match.<br>Make it yours</h2>
+    <p style="margin-top: 200px;">$99.00 </p>
+  </div>
+</div>
+
+
+
+<div> <h2>Setup and support. <span style="color: rgb(163, 165, 167);">Our Specialists are here to help.</span></h2></div>
+
+
+<div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>Personal Setup</p>
+    <h2>Set up your Apple Watch with help from a Specialist.</h2>
+    <p>From getting started to the latest features, get personalized tips in an online, one-on-one session.</p>
+    <img src="image/strore/watch-card-50-personal-setup-202408.jpg" alt="" style="width: 100%; border-radius: 10px;">
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>GETTING STARTED</p>
+    <h2>Learn how to set up your new Apple Watch.- (Opens in a new window)</h2>
+    <img src="image/strore/watch-card-50-setup-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>WATCH AND LEARN</p>
+    <h2>How AppleCare+ protects your watch. Footnote °</h2>
+    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-50-specialist-help-202403?wid=960&hei=1000&fmt=png-alpha&.v=THN0bHQ3aXRUWnE1b2xJYU54emRxUkxnN3NTOHN5WTV1c3NEYkc1TXhDMHpDSUNCV1Y3L2RIdkNlclR0M1NocC9vSTgrUklqZzI2QVVtd2lSWjdFZGRpNjVVd3FYL3JLNkNGY1pHMkttNER5TXZZdnVJS2V4Y3ZsNXpPM3JRei8" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>TODAY AT APPLE</p>
+    <h2>Join us to discover the best of Apple Watch.</h2>
+    <p>Get started or explore what’s new in free sessions at the Apple Store.</p>
+    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-50-TAA-202310?wid=960&hei=1000&fmt=p-jpg&qlt=95&.v=WlJFdHBHT2ptQmN4WWRqS1lTaGs3M1ZnVFR5VGxOMG5WYlh6ZVpnWVpmOVNTeEZoVVBncVRqTkNMNS9uNklFcGdNL0tvRHFBWjFabEJvUTIxa3lDRWI1TjE1QjNiQXUvTHJRdjFldVI3SU0" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  
+
+  
+</div>
+
+ 
+
+
+<div> <h2>The Apple Watch experience.  <span style="color: rgb(163, 165, 167);">Designed to connect with everything Apple.</span></h2></div>
+
+
+<div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>WATCHOS 11</p>
+    <h2>Check out the latest Apple Watch features.</h2>
+    <img src="image/strore/watch-card-50-watchos-202503_GEO_US.jpg" alt="" style="width: 100%; border-radius: 10px;">
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>WHY APPLE WATCH</p>
+    <h2>It’s the ultimate device for a healthy life.</h2>
+    <img src="image/strore/watch-card-50-why-202503.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <h2>You get more than a watch when you get an Apple Watch.</h2>
+    <img src="image/strore/watch-card-50-family-services-202505.jpg " alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>ARPODS</p>
+    <h2>Magically connect to your Apple Watch.</h2>
+    <img src="image/strore/all-card-50-refurb-202408.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  
+
+  
+</div>
+
+
+<div> <h2>Savings and offers.  <span style="color: rgb(163, 165, 167);"> Exclusive deals, special stores and more.</span></h2></div>
+
+
+<div class="d-flex overflow-x-scroll gap-3 bg-body-secondary py-5 px-3">
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>Busness</p>
+    <h2>From enterprise to small business, we’ll work with you. Footnote ⁴</h2>
+    <img src="image/strore/watch-card-40-business-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>Government</p>
+    <h2>Special pricing is available for state, local, and federal agencies. Footnote4</h2>
+    <img src="image/strore/watch-card-40-government-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>VETERANS AND MILITARY</p>
+    <h2>Active and veteran members may be eligible for exclusive savings. Footnote ⁴</h2>
+    <img src="image/strore/store-card-40-veteran-202409.jpg" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+  <div class=" bg-white p-3 flex-shrink-0" style="width: 33.33%; min-width: 300px; border-radius: 20px;">
+    <p>SMALL BUSINESS</p>
+    <h2>Simple solutions for all the ways you work.</h2>
+    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-card-40-business-202506?wid=800&hei=1000&fmt=p-jpg&qlt=95&.v=TnhQWVNpM3hsUmE1YlJOTTJnYm5mVUdCZTdVL3grY1JpM0hacFNZZmFrWnd5b1hKY2V3T2V4alVLZTRFVTdOK0tRNjVHZTlIV04vVjZjbEh0Rm5SYzR2Z2o4b2VQNUVQSXl6QjBMcURpOHc" alt="" style="width: 100%; border-radius: 10px;">
+    
+  </div>
+
+</div>
+   
+
+ <footer class="bg-body-secondary" style="font-size: x-small; padding: 0 150px; padding-top: 30px;">
+    
+    <div style="margin-left: 2%; margin-top: 5%; margin-bottom: 2%;">
+        <h2><span class="fw-1">Quick Links</span><h2>
+    </div>
+    <div>
+        <button class="btn border-secondary btn-outline-secondary rounded-pill">Find a Store ↗</button>
+        <button class="btn border-secondary btn-outline-secondary rounded-pill">Order Status ↗</button>
+        <button class="btn border-secondary btn-outline-secondary rounded-pill">Shopping Help ↗</button>
+        <button class="btn border-secondary btn-outline-secondary rounded-pill">Returns ↗</button>
+        <button class="btn border-secondary btn-outline-secondary rounded-pill">Your Saves ↗</button>
+    </div>
+    <p><ol>
+        <li>Available for Qualified Purchasers only. Qualified Purchasers purchasing an eligible Mac/iPad (“Eligible Product”) with eligible AirPods/accessory (“Promotion Product”) from a Qualifying Location through September 30, 2025 will receive Promotion Savings (up to $199, not to exceed the price of the Promotion Product). Customers will be charged for all items in their cart, including the Promotion Product. Only one Promotion Product per Eligible Product per Qualified Purchaser. Offer subject to availability. While supplies last. Additional restrictions apply. View full offer terms <u>here.</u></li>
+        <li> <br>Hearing Aid and Hearing Test: The Hearing Aid feature has received FDA authorization. The Hearing Test and Hearing Aid features are supported on AirPods Pro 2 with the latest firmware paired with a compatible iPhone or iPad with iOS 18 or iPadOS 18 and later and are intended for people 18 years old or older. The Hearing Aid feature is also supported on a compatible Mac with macOS Sequoia and later. It is intended for people with perceived mild to moderate hearing loss. <br><br>Hearing Protection: The Hearing Protection feature works with AirPods Pro 2 with the latest firmware when paired with a compatible iPhone, iPad, or Mac with iOS 18, iPadOS 18, or macOS Sequoia and later. Feature is only available in the U.S. and Canada. See support.apple.com/120850 for total attenuation and more information. The Hearing Protection feature is not suitable for protection against extremely loud impulse sounds, such as gunfire, fireworks, or jackhammers, or against sustained sounds louder than 110 dBA. <br><br></li>
+        <li>Trade‑in values will vary based on the condition, year, and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit or for an Apple Gift Card. Trade‑in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In‑store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Offer may not be available in all stores, and may vary between in‑store and online trade‑in. Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel, or limit quantity of any trade‑in transaction for any reason. More details are available from Apple’s trade-in partner for trade‑in and recycling of eligible devices. Restrictions and limitations may apply. <br><br>To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, Salt Lake City Branch. <br><br>Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor Apple Payments Services LLC is a bank. <br><br>If you reside in the U.S. territories, please call Goldman Sachs at 877-255-5923 with questions about Apple Card. <br><br>Learn more about how Apple Card applications are evaluated at <u>support.apple.com/kb/HT209218.</u> <br><br>Apple Intelligence is available in beta on all iPhone 16 models, iPhone 15 Pro, iPhone 15 Pro Max, iPad mini (A17 Pro), and iPad and Mac models with M1 and later, with Siri and device language set to the same supported language, as part of an iOS 18, iPadOS 18, and macOS Sequoia software update. Supported languages include English, French, German, Italian, Portuguese (Brazil), Spanish, Japanese, Korean, and Chinese (Simplified). More languages are coming over the course of the year, including Vietnamese. Some features may not be available in all regions or languages. <br><br> A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV+.Features are subject to change. Some features, applications, and services may not be available in all regions or all languages.</li>
+        <hr>
+    </ol></p>
+
+    <div class="d-flex flex-row justify-content-around">
+        <div>
+            <p><b>Shop and Learn</b></p>
+            <p>Store</p>
+            <p>Mac</p>
+            <p>iPad</p>
+            <p>iPhone</p>
+            <p>Watch</p>
+            <p>Vision</p>
+            <p>AirPods</p>
+            <p>Tv & Home</p>
+            <p>AirTag</p>
+            <p>Accessories</p>
+            <p>Gift Cards</p>
+            <p><b>Apple Wallet</b></p>
+            <p>Wallet</p>
+            <p>Apple Card</p>
+            <p>Apple Pay</p>
+            <p>Apple Cash</p>
+        </div>
+        <div>
+            <p><b>Account</b></p>
+            <p>Manage your Apple Account</p>
+            <p>Apple Store Account</p>
+            <p>iCloud.com</p>
+            <p><b>Entertainment</b></p>
+            <p>Apple One</p>
+            <p>Apple Tv+</p>
+            <p>Apple Music</p>
+            <p>Apple Arcade</p>
+            <p>Apple Fitness+</p>
+            <p>Apple News+</p>
+            <p>Apple Podcasts</p>
+            <p>Apple Books</p>
+            <p>App Store</p>
+        </div>
+        <div>
+            <p><b>Apple Store</b></p>
+            <p>Find a Store</p>
+            <p>Genius Bar</p>
+            <p>Today at Apple</p>
+            <p>Group Reservations</p>
+            <p>Apple Camp</p>
+            <p>Apple Store App</p>
+            <p>Certified Refurbished</p>
+            <p>Apple Trade In</p>
+            <p>Financing</p>
+            <p>Carrier Deals at Apple</p>
+            <p>Order Status</p>
+            <p>Shopping Help</p>
+        </div>
+        <div>
+            <p><b>For Business</b></p>
+            <p>Apple and Business</p>
+            <p>Shop for Business</p>
+            <p><b>For Education</b></p>
+            <p>Apple and Education</p>
+            <p>Shop for K-12</p>
+            <p>Shop for College</p>
+            <p><b>For Healthcare</b></p>
+            <p>Apple in Healthcare</p>
+            <p>Mac in Healthcare</p>
+            <p>Health on Apple Watch</p>
+            <p>Health Records on iPhone and iPad</p>
+            <p><b>For Government</b></p>
+            <p>Shop for Government</p>
+            <p>Shop for Veterans and Military</p>
+        </div>
+        <div>
+            <p><b>Apple Values</b></p>
+            <p>Accessibility</p>
+            <p>Education</p>
+            <p>Environment</p>
+            <p>Inclusion and Diversity</p>
+            <p>Privacy</p>
+            <p>Racial Equity and Justice</p>
+            <p>Supply Chain Innovation</p>
+            <p><b>About Apple</b></p>
+            <p>Newsroom</p>
+            <p>Apple Leadership</p>
+            <p>Career Opportunities</p>
+            <p>Investors</p>
+            <p>Ethics & Compliance</p>
+            <p>Evants</p>
+            <p>Contact Apple</p>
+        </div>
+    </div>
+    <br>
+    <p>More ways to shop: <a href="">Find an Apple Store</a> or <a href="">other retailer</a> near you. Or call <a href="">1-800-MY-APPLE</a> (1-800-692-7753).</p>
+    <br>
+    <hr>
+    <div class="d-flex justify-content-around">
+    <p>Copyright © 2025 Apple Inc. All rights reserved.</p>
+    <p>Privacy Policy | Terms of Use | Sales and Refunds | Legal | Site Map</p>
+    <p>United States</p>
+    </div>
+</footer>
+
+ 
+
+
+    
+</body>
+</html>

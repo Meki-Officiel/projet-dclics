@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav>
+            <h1 class="logo">Ben Halim<span>Zaidou</span></h1>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+        <div class="hero-text">
+            <h2>Je suis <span>Ben Halim</span>,Étudiant en Licence 2 Informatique, passionné par le développement web et les nouvelles technologies. Curieux, motivé et toujours prêt à apprendre, je développe mes compétences en HTML, CSS et JavaScript à travers des projets personnels et académiques. Mon objectif est de progresser dans le domaine du web et de créer des solutions utiles et innovantes.
+</h2>
+            <a href="#projets" class="btn">Voir mes projets</a>
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="apropos" class="about">
+        <h2>À propos</h2>
+        <div class="about-container">
+            <p>Je m'appelle <strong>Ben Halim</strong>, passionné par la création de sites web modernes et interactifs.<br>
+            Actuellement étudiant en <strong>développement web</strong>, je cherche à améliorer mes compétences en JavaScript, HTML,CSS,C,PHP.<br>
+            J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+            <img src="WhatsApp Image 2025-09-05 à 11.09.09_ee00d5c4.jpg" alt="Photo de profil">
+        </div>
+        <a href="Grey White Simple Professional CV Resume A4 Document.pdf" class="btn">Télécharger mon CV</a>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="projects">
+        <h2>Mes Projets</h2>
+        <div class="project-list">
+            <div class="card">
+                <h3>Mini-jeu interactif</h3>
+                <p>Un mini-jeu en JavaScript qui utilise les événements DOM.</p>
+                <p>#html #css #js</p>
+                <a href="#" class="btn">Voir</a>
+            </div>
+            <div class="card">
+                <h3>Site vitrine</h3>
+                <p>Un site vitrine responsive en HTML et CSS.</p>
+                <p>#html #css</p>
+                <a href="file:///D:/Geni-logiciel%20L1/HTML/Cours%20Html/boostrapp/store.html" class="btn">Voir</a>
+            </div>
+            <div class="card">
+                <h3>Application imobiliere</h3>
+                <p>Une petite application de gestion imobiliere en JavaScript.</p>
+                <p>#html #css #js #PHP,SQL</p>
+                <a href="http://localhost/nr/Projet%20Imobilier/index.php?page=home" class="btn">Voir</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section id="competences" class="skills">
+        <h2>Mes Compétences</h2>
+        <div class="skills-container">
+            <div>
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Gestion de projet <span class="bar"><span style="width:80%"></span></span></li>
+                    <li>Résolution de problème <span class="bar"><span style="width:70%"></span></span></li>
+                    <li>Adaptabilité <span class="bar"><span style="width:90%"></span></span></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Hard Skills</h3>
+                <ul>
+                    <li>HTML <span class="bar"><span style="width:90%"></span></span></li>
+                    <li>CSS <span class="bar"><span style="width:85%"></span></span></li>
+                    <li>JavaScript <span class="bar"><span style="width:70%"></span></span></li>
+                    <li>VS Code <span class="bar"><span style="width:95%"></span></span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Vous avez un projet en tête ?</h2>
+        <p>N’hésitez pas à me <span>contacter</span></p>
+        <form id="form-contact">
+            <input type="text" id="prenom" placeholder="Votre prénom" required>
+            <input type="text" id="nom" placeholder="Votre nom" required>
+            <input type="text" id="sujet" placeholder="Votre sujet" required>
+            <textarea id="message" placeholder="Votre message..." required></textarea>
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Designed by BEN HALIM avec HTML, CSS, JS - Tous droits réservés © 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
